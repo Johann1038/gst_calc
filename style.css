@@ -1,0 +1,114 @@
+/* Global reset and base styles */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0f0f0f; /* deep black */
+  color: #00ffff; /* cyan text */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container for the calculator */
+.container {
+  width: 100%;
+  max-width: 450px;
+  padding: 20px;
+}
+
+/* Card styling */
+.card {
+  background-color: #1a1a1a; /* dark card background */
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 255, 255, 0.2); /* cyan glow */
+  border: 1px solid #00ffff30;
+}
+
+/* Header */
+.card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #00ffff;
+  font-size: 24px;
+}
+
+/* Label styling */
+label {
+  font-weight: 600;
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  color: #00ffff;
+}
+
+/* Input and dropdown styles */
+input[type="number"],
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #00ffff55;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #111;
+  color: #00ffff;
+  transition: 0.3s;
+}
+
+input[type="number"]:focus,
+select:focus {
+  outline: none;
+  border-color: #00ffff;
+  box-shadow: 0 0 5px #00ffff99;
+}
+
+/* Result display box */
+.result-box {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+  text-align: center;
+}
+
+.result {
+  flex: 1;
+  margin: 0 5px;
+  padding: 12px;
+  background: #0a0a0a;
+  border-radius: 8px;
+  border: 1px solid #00ffff55;
+}
+
+.result h4 {
+  margin: 0;
+  font-size: 14px;
+  color: #00ffffcc;
+}
+
+.result p {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 6px;
+  color: #ffffff;
+}
+
+/* Reset Button */
+button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 14px;
+  background-color: #00ffff;
+  color: #000000;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #00e6e6;
+  transform: scale(1.02);
+}
